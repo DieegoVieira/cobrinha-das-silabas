@@ -1,0 +1,78 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://hud_acessibilidade.gd" id="1_hud"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sair"]
+bg_color = Color(0.898, 0.224, 0.208, 0.85)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sair_hover"]
+bg_color = Color(1.0, 0.3, 0.28, 0.95)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_som"]
+bg_color = Color(0.259, 0.647, 0.961, 0.85)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_som_hover"]
+bg_color = Color(0.35, 0.72, 1.0, 0.95)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+
+[node name="HUDAcessibilidade" type="VBoxContainer"]
+script = ExtResource("1_hud")
+offset_left = 8.0
+offset_top = 200.0
+offset_right = 58.0
+offset_bottom = 460.0
+theme_override_constants/separation = 12
+
+[node name="BtnSair" type="Button" parent="."]
+custom_minimum_size = Vector2(48, 48)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_sair")
+theme_override_styles/hover = SubResource("StyleBoxFlat_sair_hover")
+text = "✕"
+tooltip_text = "Sair"
+
+[node name="BtnSom" type="Button" parent="."]
+custom_minimum_size = Vector2(48, 48)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_som")
+theme_override_styles/hover = SubResource("StyleBoxFlat_som_hover")
+text = "🔊"
+tooltip_text = "Desativar Som"
+
+[node name="SliderVolume" type="VSlider" parent="."]
+custom_minimum_size = Vector2(48, 120)
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 0.8

@@ -1,0 +1,28 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Exported builds
+/android/
+/export/
+*.exe
+*.x86_64
+*.pck
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Gemini AI
+.gemini/
